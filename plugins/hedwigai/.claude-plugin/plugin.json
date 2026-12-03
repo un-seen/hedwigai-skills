@@ -2,7 +2,7 @@
   "name": "hedwigai",
   "displayName": "hedwigai",
   "version": "0.6.0",
-  "description": "A system of record for the spreadsheets and documents your agent keeps — versioned, schema-checked workbooks, optionally linked to a file in Google Drive or Dropbox — and cited answers from primary records: company signals, web traffic, SEO rankings, lead lists, hiring, launches, social, SEC and FDA records, imports, rents, model prices, reference checks, LaTeX papers compiled to PDF, and more.",
+  "description": "Where your agent's work is recorded and carried on — versioned, schema-checked workbooks people and other agents read, optionally linked to a file in Google Drive or Dropbox, and runs that go on after the session ends — and cited answers from primary records: company signals, web traffic, SEO rankings, lead lists, hiring, launches, social, SEC and FDA records, imports, rents, model prices, reference checks, LaTeX papers compiled to PDF, and more.",
   "author": {
     "name": "hedwigai inc",
     "email": "hello@hedwigai.com",
