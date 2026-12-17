@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "airport-traffic",
+  "displayName": "Airport flight movements",
+  "version": "0.7.0",
+  "description": "Get every flight movement at an airport on a given day, about a year back or ninety days ahead, with per-terminal and per-hour rollups. Price: $0.05 an airport-day, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "aviation",
+    "flights",
+    "airports",
+    "hedwigai",
+    "mcp"
+  ],
+  "documentationUrl": "https://github.com/un-seen/hedwigai-skills/blob/main/plugins/jobs/airport-traffic/skills/airport-traffic/SKILL.md",
+  "supportUrl": "https://github.com/un-seen/hedwigai-skills/issues",
+  "privacyPolicyUrl": "https://hedwigai.com/privacy",
+  "mcpServers": {
+    "hedwigai": {
+      "type": "http",
+      "url": "https://mcp.hedwigai.com/"
+    }
+  }
+}

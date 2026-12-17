@@ -1,0 +1,26 @@
+{
+  "name": "rental-market",
+  "displayName": "Rent comps and rent history",
+  "version": "0.7.0",
+  "description": "Research rents: rental listings and comparables in a US ZIP code or around a place in an Indian city, asking-rent history by week, HUD maximum rents and income limits by AMI percent, and census tract data with opportunity categories. Price: $0.02 or less a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "rent-comps",
+    "real-estate",
+    "hud",
+    "rentals",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "real-estate",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

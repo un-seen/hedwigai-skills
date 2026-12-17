@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "latex-papers",
+  "displayName": "Compile LaTeX to PDF",
+  "version": "0.7.0",
+  "description": "Compile a LaTeX, Typst or Markdown document to a PDF from inside the agent, fix its compile errors without the user pasting them back, and hand over a link to the PDF — through the hedwigai MCP's render_document tool. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "latex",
+    "typst",
+    "pdf",
+    "overleaf-alternative",
+    "hedwigai",
+    "mcp"
+  ],
+  "documentationUrl": "https://github.com/un-seen/hedwigai-skills/blob/main/plugins/jobs/latex-papers/skills/latex-papers/SKILL.md",
+  "supportUrl": "https://github.com/un-seen/hedwigai-skills/issues",
+  "privacyPolicyUrl": "https://hedwigai.com/privacy",
+  "mcpServers": {
+    "hedwigai": {
+      "type": "http",
+      "url": "https://mcp.hedwigai.com/"
+    }
+  }
+}

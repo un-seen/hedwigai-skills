@@ -1,0 +1,27 @@
+{
+  "name": "sec-filings",
+  "displayName": "SEC filings and financials",
+  "version": "0.7.0",
+  "description": "Read SEC EDGAR filings for a US public company — the text of a 10-K, 10-Q or 8-K, the list of its filings, cash, revenue and runway figures, public float, and who owns it from 13F filings — with the filing cited. Price: $0.05 a filing, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "sec",
+    "edgar",
+    "10-k",
+    "13f",
+    "financials",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "finance",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

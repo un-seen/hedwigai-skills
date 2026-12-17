@@ -1,0 +1,26 @@
+{
+  "name": "package-adoption",
+  "displayName": "Open-source package adoption",
+  "version": "0.7.0",
+  "description": "Measure how much an open-source package or repository is actually used — npm weekly and monthly downloads, latest version and last publish date, and GitHub stars, forks, open issues and last push. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "npm",
+    "pypi",
+    "github-stars",
+    "downloads",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "developer",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

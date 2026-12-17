@@ -15,6 +15,302 @@
       "name": "hedwigai-ask",
       "source": "./plugins/hedwigai-ask",
       "description": "For Claude Code: when a prompt is a question hedwigai can answer from public records, asks whether hedwigai or Claude should answer it."
+    },
+    {
+      "name": "form-d-raises",
+      "source": "./plugins/jobs/form-d-raises",
+      "description": "Find private funding rounds disclosed in SEC Form D filings — which companies raised, how much, when, under which exemption and with which officers named — including this month's new filings. Price: $0.00125 a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "research",
+      "keywords": [
+        "funding",
+        "form-d",
+        "startups",
+        "vc",
+        "fundraising"
+      ]
+    },
+    {
+      "name": "lead-lists",
+      "source": "./plugins/jobs/lead-lists",
+      "description": "Build a list of companies and people to contact: companies matching a description of a market, who holds a role at each, their work email addresses checked against the mail server, and email drafts that are never sent. Price: $0.03 or less a search, plus up to $0.03 a contact, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "sales",
+      "keywords": [
+        "leads",
+        "prospecting",
+        "email-finder",
+        "sales",
+        "outreach"
+      ]
+    },
+    {
+      "name": "hiring-signals",
+      "source": "./plugins/jobs/hiring-signals",
+      "description": "Find who is hiring and for what — live job posts for a role this month from Greenhouse, Lever and Ashby boards, and US sponsored-hiring filings with one employer's job titles, wages offered and worksites, or every employer adding new positions in a place or discipline. Price: $0.0015 a search; job posts free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "sales",
+      "keywords": [
+        "hiring",
+        "jobs",
+        "h1b",
+        "recruiting",
+        "buying-signals"
+      ]
+    },
+    {
+      "name": "company-signals",
+      "source": "./plugins/jobs/company-signals",
+      "description": "Find out what a company is doing right now from public signals, each cited and dated — its web traffic, Google rankings and who outranks it, sponsored hiring and new seats, recent Form D raises, new subdomains going live, and trademarks it has filed for products not yet launched. Price: from $0.0003 a lookup, by source, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "research",
+      "keywords": [
+        "competitor-research",
+        "account-research",
+        "company-signals"
+      ]
+    },
+    {
+      "name": "launch-signals",
+      "source": "./plugins/jobs/launch-signals",
+      "description": "Spot what a company is about to launch before it announces it — new subdomains going live (api., checkout., status.), trademark applications for products not yet on sale, FCC radio equipment registrations, and FDA medical device establishment registrations. Price: $0.003 a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "research",
+      "keywords": [
+        "launches",
+        "trademarks",
+        "subdomains",
+        "fcc",
+        "competitive-intelligence"
+      ]
+    },
+    {
+      "name": "web-traffic",
+      "source": "./plugins/jobs/web-traffic",
+      "description": "Estimate and compare websites' monthly visits from Google organic search, for one domain or up to 1,000 at once, with the month and source stated. Price: $0.03 or less for up to 1,000 domains, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "marketing",
+      "keywords": [
+        "traffic",
+        "seo",
+        "similarweb-alternative",
+        "market-research"
+      ]
+    },
+    {
+      "name": "seo-rankings",
+      "source": "./plugins/jobs/seo-rankings",
+      "description": "Check where a website ranks on Google for each of a list of keywords, and which sites rank above it, with the history of past checks. Price: $0.0625 a check, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "marketing",
+      "keywords": [
+        "seo",
+        "rank-tracking",
+        "serp",
+        "keywords"
+      ]
+    },
+    {
+      "name": "social-listening",
+      "source": "./plugins/jobs/social-listening",
+      "description": "Read what a person, company or topic says in public on X, LinkedIn, Instagram and YouTube — profiles, posts, replies, comments, reactions, followers and keyword search. Price: $0.025 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "marketing",
+      "keywords": [
+        "social",
+        "x",
+        "linkedin",
+        "instagram",
+        "youtube",
+        "reddit"
+      ]
+    },
+    {
+      "name": "sec-filings",
+      "source": "./plugins/jobs/sec-filings",
+      "description": "Read SEC EDGAR filings for a US public company — the text of a 10-K, 10-Q or 8-K, the list of its filings, cash, revenue and runway figures, public float, and who owns it from 13F filings — with the filing cited. Price: $0.05 a filing, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "finance",
+      "keywords": [
+        "sec",
+        "edgar",
+        "10-k",
+        "13f",
+        "financials"
+      ]
+    },
+    {
+      "name": "fda-lookup",
+      "source": "./plugins/jobs/fda-lookup",
+      "description": "Look up US FDA records with the record cited — a drug's approved label (indications, boxed warning, route), every FDA application for a molecule and when it was first approved, Orange Book patent expiries, and medical device establishment registrations. Price: $0.05 or less a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "healthcare",
+      "keywords": [
+        "fda",
+        "drug-labels",
+        "approvals",
+        "medical-devices"
+      ]
+    },
+    {
+      "name": "biotech-diligence",
+      "source": "./plugins/jobs/biotech-diligence",
+      "description": "Biotech and biopharma due diligence with a cited source for every claim. Price: $0.05 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "healthcare",
+      "keywords": [
+        "biotech",
+        "due-diligence",
+        "clinical-trials",
+        "pharma"
+      ]
+    },
+    {
+      "name": "us-importers",
+      "source": "./plugins/jobs/us-importers",
+      "description": "Find US importers and their overseas suppliers from customs bill-of-lading records — who ships to an importer, who an exporter sells to in the US, and each company's shipments by date and HS code. Price: $0.25 or less a search, less for one already fetched, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "sales",
+      "keywords": [
+        "import-data",
+        "bill-of-lading",
+        "suppliers",
+        "trade-data",
+        "tariffs"
+      ]
+    },
+    {
+      "name": "new-venue-openings",
+      "source": "./plugins/jobs/new-venue-openings",
+      "description": "Find businesses newly licensed to open — bars, restaurants and food shops with a new liquor licence or retail food permit — in Chicago, New York, Colorado and Missouri. Price: $0.006 a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "sales",
+      "keywords": [
+        "liquor-licenses",
+        "restaurants",
+        "local-leads",
+        "food-permits"
+      ]
+    },
+    {
+      "name": "trucking-fleets",
+      "source": "./plugins/jobs/trucking-fleets",
+      "description": "Look up US motor carriers from the federal census — a carrier's fleet size, drivers, address and registration date; every trucking company that registered since a date; and carriers whose fleet just changed size. Price: $0.0015 a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "sales",
+      "keywords": [
+        "fmcsa",
+        "trucking",
+        "fleets",
+        "logistics-leads"
+      ]
+    },
+    {
+      "name": "rental-market",
+      "source": "./plugins/jobs/rental-market",
+      "description": "Research rents: rental listings and comparables in a US ZIP code or around a place in an Indian city, asking-rent history by week, HUD maximum rents and income limits by AMI percent, and census tract data with opportunity categories. Price: $0.02 or less a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "real-estate",
+      "keywords": [
+        "rent-comps",
+        "real-estate",
+        "hud",
+        "rentals"
+      ]
+    },
+    {
+      "name": "airport-traffic",
+      "source": "./plugins/jobs/airport-traffic",
+      "description": "Get every flight movement at an airport on a given day, about a year back or ninety days ahead, with per-terminal and per-hour rollups. Price: $0.05 an airport-day, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "research",
+      "keywords": [
+        "aviation",
+        "flights",
+        "airports"
+      ]
+    },
+    {
+      "name": "llm-prices",
+      "source": "./plugins/jobs/llm-prices",
+      "description": "Compare what every provider charges for current language models, per million input and output tokens, with cache prices, speed tiers, quantization, context length and uptime. Price: $0.003 a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "developer",
+      "keywords": [
+        "llm-pricing",
+        "openrouter",
+        "model-prices",
+        "tokens"
+      ]
+    },
+    {
+      "name": "reference-checker",
+      "source": "./plugins/jobs/reference-checker",
+      "description": "Check every reference in a thesis, dissertation, paper, grant proposal or report: each entry under References or Bibliography is looked up in Crossref and on the web and marked found, found with different authors or year, or not found, and each sentence that cites it — [3], (Smith et al., 2020), Smith (2020), a footnote — is read against the work it cites. Price: $0.05 a document, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "writing",
+      "keywords": [
+        "citations",
+        "references",
+        "bibtex",
+        "academic-writing",
+        "retractions"
+      ]
+    },
+    {
+      "name": "latex-papers",
+      "source": "./plugins/jobs/latex-papers",
+      "description": "Compile a LaTeX, Typst or Markdown document to a PDF from inside the agent, fix its compile errors without the user pasting them back, and hand over a link to the PDF — through the hedwigai MCP's render_document tool. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "writing",
+      "keywords": [
+        "latex",
+        "typst",
+        "pdf",
+        "overleaf-alternative"
+      ]
+    },
+    {
+      "name": "cited-web-research",
+      "source": "./plugins/jobs/cited-web-research",
+      "description": "Research a question on the web and keep the original of every page and PDF you cite — ranked search results, the passages of pages that bear on a question, archived originals with a citable link, and a live browser for pages that need clicks. Price: $0.0625 or less a request; a live browser $0.005 a minute, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "research",
+      "keywords": [
+        "web-research",
+        "citations",
+        "scraping",
+        "browser"
+      ]
+    },
+    {
+      "name": "email-deliverability",
+      "source": "./plugins/jobs/email-deliverability",
+      "description": "Check a domain's email authentication and registration — SPF, DKIM, DMARC policy, MX and nameservers, and how old the domain is. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "developer",
+      "keywords": [
+        "spf",
+        "dkim",
+        "dmarc",
+        "deliverability",
+        "dns"
+      ]
+    },
+    {
+      "name": "package-adoption",
+      "source": "./plugins/jobs/package-adoption",
+      "description": "Measure how much an open-source package or repository is actually used — npm weekly and monthly downloads, latest version and last publish date, and GitHub stars, forks, open issues and last push. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "developer",
+      "keywords": [
+        "npm",
+        "pypi",
+        "github-stars",
+        "downloads"
+      ]
+    },
+    {
+      "name": "excel-workbooks",
+      "source": "./plugins/jobs/excel-workbooks",
+      "description": "Read and edit Excel workbooks the way Excel does — values and formulas, inserting and deleting rows and columns with every reference following, formats, named ranges and pivots, with formulas recalculated on save — on files in the user's connected Dropbox or Google Drive. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "productivity",
+      "keywords": [
+        "excel",
+        "xlsx",
+        "spreadsheets",
+        "formulas"
+      ]
+    },
+    {
+      "name": "edi-remittance",
+      "source": "./plugins/jobs/edi-remittance",
+      "description": "Turn X12 EDI payment files into readable CSV — the 820 remittance advice and the 812 credit/debit adjustment — with the reason code on every line. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "finance",
+      "keywords": [
+        "edi",
+        "x12",
+        "remittance",
+        "accounts-receivable"
+      ]
     }
   ]
 }

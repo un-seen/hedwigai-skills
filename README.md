@@ -12,6 +12,48 @@ Skills for AI agents that turn questions about companies, markets and people int
 
 They run on the [hedwigai MCP](https://claude.ai/directory/hedwigai). Larger jobs become **workbooks**: living documents that a research run writes, cites and keeps current, and that tell you when a cited source changes.
 
+## Install one job
+
+Each job is also its own plugin, so you can add only what you need. Every one brings the hedwigai MCP with it, and is paid per request from the account's prepaid credit; new accounts start with $2 free.
+
+Claude Code:
+
+```
+/plugin marketplace add un-seen/hedwigai-skills
+/plugin install form-d-raises@hedwigai
+```
+
+Cursor: add this repository as a plugin marketplace, then pick a job. GitHub Copilot: `plugins/copilot` carries every skill. Any agent that reads skills: `npx skills add un-seen/hedwigai-skills`.
+
+| Plugin | Job | Price |
+| --- | --- | --- |
+| `form-d-raises` | Who raised money | $0.00125 a search |
+| `lead-lists` | Lead lists with checked emails | $0.03 or less a search, plus up to $0.03 a contact |
+| `hiring-signals` | Who is hiring | $0.0015 a search; job posts free |
+| `company-signals` | What a company is doing now | from $0.0003 a lookup, by source |
+| `launch-signals` | Launches before they are announced | $0.003 a lookup |
+| `web-traffic` | Website traffic estimates | $0.03 or less for up to 1,000 domains |
+| `seo-rankings` | Google rankings and who outranks you | $0.0625 a check |
+| `social-listening` | Social listening | $0.025 or less a request |
+| `sec-filings` | SEC filings and financials | $0.05 a filing |
+| `fda-lookup` | FDA labels, approvals and devices | $0.05 or less a lookup |
+| `biotech-diligence` | Biotech diligence memos | $0.05 or less a request |
+| `us-importers` | US importers and their suppliers | $0.25 or less a search, less for one already fetched |
+| `new-venue-openings` | New bars and restaurants about to open | $0.006 a search |
+| `trucking-fleets` | Trucking fleets | $0.0015 a search |
+| `rental-market` | Rent comps and rent history | $0.02 or less a search |
+| `airport-traffic` | Airport flight movements | $0.05 an airport-day |
+| `llm-prices` | LLM prices across providers | $0.003 a lookup |
+| `reference-checker` | Reference checker for papers and theses | $0.05 a document |
+| `latex-papers` | Compile LaTeX to PDF | free |
+| `cited-web-research` | Cited web research | $0.0625 or less a request; a live browser $0.005 a minute |
+| `email-deliverability` | Email deliverability check | free |
+| `package-adoption` | Open-source package adoption | free |
+| `excel-workbooks` | Excel workbooks edited like Excel | free |
+| `edi-remittance` | EDI 820 and 812 to CSV | free |
+
+The job plugins are generated from `plugins/hedwigai/skills` by `scripts/build_plugins.py`; edit the skill and `plugins/jobs.json`, then rerun it.
+
 ## Skills
 
 | Skill | Use it for |
