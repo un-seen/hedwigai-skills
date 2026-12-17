@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.hedwigai/hedwigai",
   "title": "hedwigai",
-  "description": "Cited live data your agent saves into checked workbooks.",
-  "version": "1.3.2",
+  "description": "Cited data your agent saves into checked workbooks.",
+  "version": "1.4.2",
   "websiteUrl": "https://www.hedwigai.com",
   "repository": {
     "url": "https://github.com/un-seen/hedwigai-skills",
