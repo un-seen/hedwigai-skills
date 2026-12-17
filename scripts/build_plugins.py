@@ -81,7 +81,7 @@ def wanted():
     files[COPILOT / "plugin.json"] = dump({
         "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
         "name": "hedwigai", "version": version,
-        "description": "Cited answers from primary records for Copilot through the hedwigai MCP: who raised money, who is hiring, lead lists with checked emails, website traffic, Google rankings, SEC and FDA records, US importers, rents, LLM prices and more, each priced per request from a prepaid credit ($2 free). Results that matter are kept in versioned, schema-checked workbooks.",
+        "description": "Cited live data your agent saves into checked workbooks, for Copilot through the hedwigai MCP: who raised money, who is hiring, lead lists with checked emails, website traffic, Google rankings, SEC and FDA records, US importers, rents, LLM prices and more, each priced per request from a prepaid credit ($2 free). Results that matter are kept in versioned, schema-checked workbooks.",
         "author": AUTHOR, "homepage": "https://hedwigai.com", "repository": f"{REPO}/tree/main/plugins/copilot",
         "license": "MIT", "keywords": ["mcp", "research", "leads", "seo", "sec", "fda", "trade-data", "workbooks"],
     }).encode()

@@ -8,7 +8,7 @@
 [![mcp.so](https://img.shields.io/badge/mcp.so-hedwigai-black)](https://mcp.so/servers/hedwigai)
 [![License](https://img.shields.io/github/license/un-seen/hedwigai-skills?color=black)](LICENSE)
 
-Skills for AI agents that turn questions about companies, markets and people into answers grounded in primary records — web traffic and Google rankings, leads and checked emails, hiring, raises, launches, social posts, SEC filings, FDA records, US customs shipments, rents, model prices — with a source cited for every claim. They also check the references in a thesis or paper.
+**Cited live data your agent saves into checked workbooks.** Skills for AI agents that turn questions about companies, markets and people into answers grounded in primary records — web traffic and Google rankings, leads and checked emails, hiring, raises, launches, social posts, SEC filings, FDA records, US customs shipments, rents, model prices — with a source cited for every claim. They also check the references in a thesis or paper.
 
 They run on the [hedwigai MCP](https://claude.ai/directory/hedwigai). Larger jobs become **workbooks**: living documents that a research run writes, cites and keeps current, and that tell you when a cited source changes.
 
