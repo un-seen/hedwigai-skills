@@ -5,7 +5,7 @@
     "email": "hello@hedwigai.com"
   },
   "metadata": {
-    "description": "Where your agent's work is recorded and carried on: workbooks people and other agents read, runs that go on after the session ends, and skills for research from primary records: company signals, web traffic, SEO rankings, lead lists, hiring, launches, social, SEC and FDA records, imports, rents, model prices and more.",
+    "description": "Cited live data your agent saves into checked workbooks: company signals, web traffic, SEO rankings, lead lists, hiring, launches, social, SEC and FDA records, imports, rents, model prices and more, each with its source; workbooks are versioned and schema-checked, and runs go on after the session ends.",
     "version": "0.7.0"
   },
   "plugins": [
