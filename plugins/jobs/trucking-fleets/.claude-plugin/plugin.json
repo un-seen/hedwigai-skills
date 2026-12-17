@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "trucking-fleets",
+  "displayName": "Trucking fleets",
+  "version": "0.7.0",
+  "description": "Look up US motor carriers from the federal census — a carrier's fleet size, drivers, address and registration date; every trucking company that registered since a date; and carriers whose fleet just changed size. Price: $0.0015 a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "fmcsa",
+    "trucking",
+    "fleets",
+    "logistics-leads",
+    "hedwigai",
+    "mcp"
+  ],
+  "documentationUrl": "https://github.com/un-seen/hedwigai-skills/blob/main/plugins/jobs/trucking-fleets/skills/trucking-fleets/SKILL.md",
+  "supportUrl": "https://github.com/un-seen/hedwigai-skills/issues",
+  "privacyPolicyUrl": "https://hedwigai.com/privacy",
+  "mcpServers": {
+    "hedwigai": {
+      "type": "http",
+      "url": "https://mcp.hedwigai.com/"
+    }
+  }
+}

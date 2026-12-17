@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "fda-lookup",
+  "displayName": "FDA labels, approvals and devices",
+  "version": "0.7.0",
+  "description": "Look up US FDA records with the record cited — a drug's approved label (indications, boxed warning, route), every FDA application for a molecule and when it was first approved, Orange Book patent expiries, and medical device establishment registrations. Price: $0.05 or less a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "fda",
+    "drug-labels",
+    "approvals",
+    "medical-devices",
+    "hedwigai",
+    "mcp"
+  ],
+  "documentationUrl": "https://github.com/un-seen/hedwigai-skills/blob/main/plugins/jobs/fda-lookup/skills/fda-lookup/SKILL.md",
+  "supportUrl": "https://github.com/un-seen/hedwigai-skills/issues",
+  "privacyPolicyUrl": "https://hedwigai.com/privacy",
+  "mcpServers": {
+    "hedwigai": {
+      "type": "http",
+      "url": "https://mcp.hedwigai.com/"
+    }
+  }
+}

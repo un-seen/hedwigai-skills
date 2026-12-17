@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "edi-remittance",
+  "displayName": "EDI 820 and 812 to CSV",
+  "version": "0.7.0",
+  "description": "Turn X12 EDI payment files into readable CSV — the 820 remittance advice and the 812 credit/debit adjustment — with the reason code on every line. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "edi",
+    "x12",
+    "remittance",
+    "accounts-receivable",
+    "hedwigai",
+    "mcp"
+  ],
+  "documentationUrl": "https://github.com/un-seen/hedwigai-skills/blob/main/plugins/jobs/edi-remittance/skills/edi-remittance/SKILL.md",
+  "supportUrl": "https://github.com/un-seen/hedwigai-skills/issues",
+  "privacyPolicyUrl": "https://hedwigai.com/privacy",
+  "mcpServers": {
+    "hedwigai": {
+      "type": "http",
+      "url": "https://mcp.hedwigai.com/"
+    }
+  }
+}

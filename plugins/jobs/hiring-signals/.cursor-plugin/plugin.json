@@ -1,0 +1,27 @@
+{
+  "name": "hiring-signals",
+  "displayName": "Who is hiring",
+  "version": "0.7.0",
+  "description": "Find who is hiring and for what — live job posts for a role this month from Greenhouse, Lever and Ashby boards, and US sponsored-hiring filings with one employer's job titles, wages offered and worksites, or every employer adding new positions in a place or discipline. Price: $0.0015 a search; job posts free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "hiring",
+    "jobs",
+    "h1b",
+    "recruiting",
+    "buying-signals",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "sales",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

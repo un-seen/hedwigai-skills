@@ -1,0 +1,28 @@
+{
+  "name": "social-listening",
+  "displayName": "Social listening",
+  "version": "0.7.0",
+  "description": "Read what a person, company or topic says in public on X, LinkedIn, Instagram and YouTube — profiles, posts, replies, comments, reactions, followers and keyword search. Price: $0.025 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "social",
+    "x",
+    "linkedin",
+    "instagram",
+    "youtube",
+    "reddit",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "marketing",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

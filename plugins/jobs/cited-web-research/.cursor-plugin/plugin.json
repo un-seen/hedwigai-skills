@@ -1,0 +1,26 @@
+{
+  "name": "cited-web-research",
+  "displayName": "Cited web research",
+  "version": "0.7.0",
+  "description": "Research a question on the web and keep the original of every page and PDF you cite — ranked search results, the passages of pages that bear on a question, archived originals with a citable link, and a live browser for pages that need clicks. Price: $0.0625 or less a request; a live browser $0.005 a minute, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "web-research",
+    "citations",
+    "scraping",
+    "browser",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "research",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

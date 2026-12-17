@@ -1,0 +1,30 @@
+{
+  "_about": "One plugin per job, generated from plugins/hedwigai/skills/<skill> by scripts/build_plugins.py. Edit the skill there and this list here, never the generated plugins/jobs/ tree. Prices are the hedwigai programs' list prices (`programs list` in the hedwigai shell) and are billed to the account's prepaid credit; new accounts start with $2 free.",
+  "version": "0.7.0",
+  "jobs": [
+    {"skill": "form-d-raises", "title": "Who raised money", "category": "research", "price": "$0.00125 a search", "keywords": ["funding", "form-d", "startups", "vc", "fundraising"]},
+    {"skill": "lead-lists", "title": "Lead lists with checked emails", "category": "sales", "price": "$0.03 or less a search, plus up to $0.03 a contact", "keywords": ["leads", "prospecting", "email-finder", "sales", "outreach"]},
+    {"skill": "hiring-signals", "title": "Who is hiring", "category": "sales", "price": "$0.0015 a search; job posts free", "keywords": ["hiring", "jobs", "h1b", "recruiting", "buying-signals"]},
+    {"skill": "company-signals", "title": "What a company is doing now", "category": "research", "price": "from $0.0003 a lookup, by source", "keywords": ["competitor-research", "account-research", "company-signals"]},
+    {"skill": "launch-signals", "title": "Launches before they are announced", "category": "research", "price": "$0.003 a lookup", "keywords": ["launches", "trademarks", "subdomains", "fcc", "competitive-intelligence"]},
+    {"skill": "web-traffic", "title": "Website traffic estimates", "category": "marketing", "price": "$0.03 or less for up to 1,000 domains", "keywords": ["traffic", "seo", "similarweb-alternative", "market-research"]},
+    {"skill": "seo-rankings", "title": "Google rankings and who outranks you", "category": "marketing", "price": "$0.0625 a check", "keywords": ["seo", "rank-tracking", "serp", "keywords"]},
+    {"skill": "social-listening", "title": "Social listening", "category": "marketing", "price": "$0.025 or less a request", "keywords": ["social", "x", "linkedin", "instagram", "youtube", "reddit"]},
+    {"skill": "sec-filings", "title": "SEC filings and financials", "category": "finance", "price": "$0.05 a filing", "keywords": ["sec", "edgar", "10-k", "13f", "financials"]},
+    {"skill": "fda-lookup", "title": "FDA labels, approvals and devices", "category": "healthcare", "price": "$0.05 or less a lookup", "keywords": ["fda", "drug-labels", "approvals", "medical-devices"]},
+    {"skill": "biotech-diligence", "title": "Biotech diligence memos", "category": "healthcare", "price": "$0.05 or less a request", "keywords": ["biotech", "due-diligence", "clinical-trials", "pharma"]},
+    {"skill": "us-importers", "title": "US importers and their suppliers", "category": "sales", "price": "$0.25 or less a search, less for one already fetched", "keywords": ["import-data", "bill-of-lading", "suppliers", "trade-data", "tariffs"]},
+    {"skill": "new-venue-openings", "title": "New bars and restaurants about to open", "category": "sales", "price": "$0.006 a search", "keywords": ["liquor-licenses", "restaurants", "local-leads", "food-permits"]},
+    {"skill": "trucking-fleets", "title": "Trucking fleets", "category": "sales", "price": "$0.0015 a search", "keywords": ["fmcsa", "trucking", "fleets", "logistics-leads"]},
+    {"skill": "rental-market", "title": "Rent comps and rent history", "category": "real-estate", "price": "$0.02 or less a search", "keywords": ["rent-comps", "real-estate", "hud", "rentals"]},
+    {"skill": "airport-traffic", "title": "Airport flight movements", "category": "research", "price": "$0.05 an airport-day", "keywords": ["aviation", "flights", "airports"]},
+    {"skill": "llm-prices", "title": "LLM prices across providers", "category": "developer", "price": "$0.003 a lookup", "keywords": ["llm-pricing", "openrouter", "model-prices", "tokens"]},
+    {"skill": "reference-checker", "title": "Reference checker for papers and theses", "category": "writing", "price": "$0.05 a document", "keywords": ["citations", "references", "bibtex", "academic-writing", "retractions"]},
+    {"skill": "latex-papers", "title": "Compile LaTeX to PDF", "category": "writing", "price": "free", "keywords": ["latex", "typst", "pdf", "overleaf-alternative"]},
+    {"skill": "cited-web-research", "title": "Cited web research", "category": "research", "price": "$0.0625 or less a request; a live browser $0.005 a minute", "keywords": ["web-research", "citations", "scraping", "browser"]},
+    {"skill": "email-deliverability", "title": "Email deliverability check", "category": "developer", "price": "free", "keywords": ["spf", "dkim", "dmarc", "deliverability", "dns"]},
+    {"skill": "package-adoption", "title": "Open-source package adoption", "category": "developer", "price": "free", "keywords": ["npm", "pypi", "github-stars", "downloads"]},
+    {"skill": "excel-workbooks", "title": "Excel workbooks edited like Excel", "category": "productivity", "price": "free", "keywords": ["excel", "xlsx", "spreadsheets", "formulas"]},
+    {"skill": "edi-remittance", "title": "EDI 820 and 812 to CSV", "category": "finance", "price": "free", "keywords": ["edi", "x12", "remittance", "accounts-receivable"]}
+  ]
+}

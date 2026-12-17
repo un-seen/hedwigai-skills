@@ -1,0 +1,26 @@
+{
+  "name": "new-venue-openings",
+  "displayName": "New bars and restaurants about to open",
+  "version": "0.7.0",
+  "description": "Find businesses newly licensed to open — bars, restaurants and food shops with a new liquor licence or retail food permit — in Chicago, New York, Colorado and Missouri. Price: $0.006 a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "liquor-licenses",
+    "restaurants",
+    "local-leads",
+    "food-permits",
+    "hedwigai",
+    "mcp"
+  ],
+  "category": "sales",
+  "logo": "icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

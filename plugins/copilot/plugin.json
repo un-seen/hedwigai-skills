@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hedwigai",
+  "version": "0.7.0",
+  "description": "Cited answers from primary records for Copilot through the hedwigai MCP: who raised money, who is hiring, lead lists with checked emails, website traffic, Google rankings, SEC and FDA records, US importers, rents, LLM prices and more, each priced per request from a prepaid credit ($2 free). Results that matter are kept in versioned, schema-checked workbooks.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills/tree/main/plugins/copilot",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "research",
+    "leads",
+    "seo",
+    "sec",
+    "fda",
+    "trade-data",
+    "workbooks"
+  ]
+}

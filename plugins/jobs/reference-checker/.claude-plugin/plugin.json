@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "reference-checker",
+  "displayName": "Reference checker for papers and theses",
+  "version": "0.7.0",
+  "description": "Check every reference in a thesis, dissertation, paper, grant proposal or report: each entry under References or Bibliography is looked up in Crossref and on the web and marked found, found with different authors or year, or not found, and each sentence that cites it — [3], (Smith et al., 2020), Smith (2020), a footnote — is read against the work it cites. Price: $0.05 a document, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": [
+    "citations",
+    "references",
+    "bibtex",
+    "academic-writing",
+    "retractions",
+    "hedwigai",
+    "mcp"
+  ],
+  "documentationUrl": "https://github.com/un-seen/hedwigai-skills/blob/main/plugins/jobs/reference-checker/skills/reference-checker/SKILL.md",
+  "supportUrl": "https://github.com/un-seen/hedwigai-skills/issues",
+  "privacyPolicyUrl": "https://hedwigai.com/privacy",
+  "mcpServers": {
+    "hedwigai": {
+      "type": "http",
+      "url": "https://mcp.hedwigai.com/"
+    }
+  }
+}
