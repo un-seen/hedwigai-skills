@@ -1,7 +1,7 @@
 {
   "name": "package-adoption",
   "displayName": "Open-source package adoption",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Measure how much an open-source package or repository is actually used — npm weekly and monthly downloads, latest version and last publish date, and GitHub stars, forks, open issues and last push. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

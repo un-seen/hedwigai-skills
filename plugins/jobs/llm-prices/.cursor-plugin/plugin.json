@@ -1,7 +1,7 @@
 {
   "name": "llm-prices",
   "displayName": "LLM prices across providers",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Compare what every provider charges for current language models, per million input and output tokens, with cache prices, speed tiers, quantization, context length and uptime. Price: $0.003 a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

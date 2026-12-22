@@ -1,7 +1,7 @@
 {
   "name": "web-traffic",
   "displayName": "Website traffic estimates",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Estimate and compare websites' monthly visits from Google organic search, for one domain or up to 1,000 at once, with the month and source stated. Price: $0.03 or less for up to 1,000 domains, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

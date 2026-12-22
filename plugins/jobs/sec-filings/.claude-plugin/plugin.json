@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "sec-filings",
   "displayName": "SEC filings and financials",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Read SEC EDGAR filings for a US public company — the text of a 10-K, 10-Q or 8-K, the list of its filings, cash, revenue and runway figures, public float, and who owns it from 13F filings — with the filing cited. Price: $0.05 a filing, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

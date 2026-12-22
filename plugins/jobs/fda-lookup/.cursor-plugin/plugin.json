@@ -1,7 +1,7 @@
 {
   "name": "fda-lookup",
   "displayName": "FDA labels, approvals and devices",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Look up US FDA records with the record cited — a drug's approved label (indications, boxed warning, route), every FDA application for a molecule and when it was first approved, Orange Book patent expiries, and medical device establishment registrations. Price: $0.05 or less a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

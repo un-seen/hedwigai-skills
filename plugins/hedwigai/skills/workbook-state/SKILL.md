@@ -8,7 +8,7 @@ description: "Keep state that must outlive this session, or be shared with peopl
 A hedwigai workbook is one document: tabs of markdown, or an Excel or Word file. It is the place to keep state that has to survive this session or be read by someone else, because:
 
 - **Every write is a new version.** The one before is kept, and `write_workbook` with `restore_version` brings it back.
-- **A stale write is refused.** `write_workbook` takes the `base_version` you read. If someone (a person in Excel, another agent, a run) wrote since, your write is refused rather than merged over theirs: read again and redo the change.
+- **A write on an older version is merged.** `write_workbook` takes the `base_version` you read. If someone (a person in Excel, another agent, a run) wrote since, your change is merged onto theirs, and refused only where the same lines were changed differently: read again and redo that part.
 - **A schema guards the tables.** A workbook can carry a schema (`read_workbook` with `schema: true`): each table's columns, types, required cells, keys and references. An edit that breaks it is refused with a `SchemaError` per cell, so a tracker cannot drift into a shape the next reader does not expect.
 - **The file can stay where the user keeps it.** `link_workbook` makes a file in Google Drive or Dropbox the record: work starts from the file as it stands, and each new version is written back to the same file, its sharing and history kept.
 

@@ -37,8 +37,10 @@ Run `programs list` in `bash` for every program and what it bills. Each skill be
 | What is a company doing right now? | company-signals | several, below |
 | How much search traffic does a site get? | web-traffic | `traffic` |
 | Where does a site rank on Google, and who is above it? | seo-rankings | `rank`, `series` |
+| What do ChatGPT and Google's AI answers say, and do they cite this site? | ai-answer-visibility | `aeo` |
+| Which search phrases to advertise on, and how did the ads do each week? | ad-planning | `keywords`, workbooks |
 | Companies, people and checked emails to contact | lead-lists | `outreach`, `mail` (drafts only) |
-| Who is hiring, for what, at what wage? | hiring-signals | `company-hiring`, `h1b-hiring` |
+| Who is hiring, for what, at what wage? | hiring-signals | `jobs`, `company-hiring`, `h1b-hiring` |
 | What is a company about to launch? | launch-signals | `webcertificates`, `us-trademarks`, `fcc`, `fda` |
 | Who just raised? | form-d-raises | `funding` |
 | What does a person, brand or topic say in public? | social-listening | `social` |
@@ -46,6 +48,8 @@ Run `programs list` in `bash` for every program and what it bills. Each skill be
 | Drug labels, approvals, patents; device registrations | fda-lookup | `biotech drug`, `fda` |
 | A biotech diligence memo | biotech-diligence | workbooks, `biotech` |
 | US importers and their suppliers | us-importers | `trade` |
+| The US import duty on a product from a country | (none) | `trade hts duty` |
+| A listed company's income statement, or several side by side | (none) | `pnl` |
 | New bars and restaurants licensed to open | new-venue-openings | `us-business-license` |
 | Trucking companies and growing fleets | trucking-fleets | `us-motor-carriers` |
 | Rent comps, AMI limits, tract data | rental-market | `realestate-us`, `realestate-in` |
@@ -55,7 +59,7 @@ Run `programs list` in `bash` for every program and what it bills. Each skill be
 | npm downloads and GitHub activity | package-adoption | `registry` |
 | Do the references in a thesis or paper exist, and say what the text claims? | reference-checker | a lattice-room workbook, `biotech literature crossref` |
 | Compile a LaTeX, Typst or Markdown paper to a PDF and fix its errors | latex-papers | the `render_document` tool |
-| Web research with every source held and cited | cited-web-research | `browser`, `pplx` |
+| Web research with every source held and cited | cited-web-research | `browser` |
 | Reading and editing Excel files | excel-workbooks | `xlsx` |
 | X12 820/812 remittance files | edi-remittance | `edi` |
 

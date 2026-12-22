@@ -1,7 +1,7 @@
 {
   "name": "trucking-fleets",
   "displayName": "Trucking fleets",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Look up US motor carriers from the federal census — a carrier's fleet size, drivers, address and registration date; every trucking company that registered since a date; and carriers whose fleet just changed size. Price: $0.0015 a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

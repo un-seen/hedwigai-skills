@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "rental-market",
   "displayName": "Rent comps and rent history",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Research rents: rental listings and comparables in a US ZIP code or around a place in an Indian city, asking-rent history by week, HUD maximum rents and income limits by AMI percent, and census tract data with opportunity categories. Price: $0.02 or less a search, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

@@ -33,7 +33,9 @@ Cursor: add this repository as a plugin marketplace, then pick a job. GitHub Cop
 | `company-signals` | What a company is doing now | from $0.0003 a lookup, by source |
 | `launch-signals` | Launches before they are announced | $0.003 a lookup |
 | `web-traffic` | Website traffic estimates | $0.03 or less for up to 1,000 domains |
-| `seo-rankings` | Google rankings and who outranks you | $0.0625 a check |
+| `seo-rankings` | Google rankings and who outranks you | $0.00125 a check |
+| `ai-answer-visibility` | How ChatGPT and Google AI answer | $0.02 or less an engine asked |
+| `ad-planning` | Search phrases to advertise on | $0.188 a list of up to 1,000 phrases |
 | `social-listening` | Social listening | $0.025 or less a request |
 | `sec-filings` | SEC filings and financials | $0.05 a filing |
 | `fda-lookup` | FDA labels, approvals and devices | $0.05 or less a lookup |
@@ -46,7 +48,7 @@ Cursor: add this repository as a plugin marketplace, then pick a job. GitHub Cop
 | `llm-prices` | LLM prices across providers | $0.003 a lookup |
 | `reference-checker` | Reference checker for papers and theses | $0.05 a document |
 | `latex-papers` | Compile LaTeX to PDF | free |
-| `cited-web-research` | Cited web research | $0.0625 or less a request; a live browser $0.005 a minute |
+| `cited-web-research` | Cited web research | $0.02 or less a request; a live browser $0.005 a minute |
 | `email-deliverability` | Email deliverability check | free |
 | `package-adoption` | Open-source package adoption | free |
 | `excel-workbooks` | Excel workbooks edited like Excel | free |
@@ -63,11 +65,13 @@ The job plugins are generated from `plugins/hedwigai/skills` by `scripts/build_p
 | [company-signals](plugins/hedwigai/skills/company-signals/SKILL.md) | What a company is doing now — traffic, rankings, hiring, raises, launches, liens — for competitor teardowns and account research |
 | [web-traffic](plugins/hedwigai/skills/web-traffic/SKILL.md) | Estimated monthly Google organic visits for up to 1,000 domains at once |
 | [seo-rankings](plugins/hedwigai/skills/seo-rankings/SKILL.md) | Where a site ranks on Google for each keyword, who is above it, and the history |
+| [ai-answer-visibility](plugins/hedwigai/skills/ai-answer-visibility/SKILL.md) | What ChatGPT, Gemini and Google's AI answers say to a question, and whether a site is cited |
+| [ad-planning](plugins/hedwigai/skills/ad-planning/SKILL.md) | Google searches a month and click prices per phrase, and a workbook of weekly ad results |
 | [lead-lists](plugins/hedwigai/skills/lead-lists/SKILL.md) | Companies matching a description, who holds a role, checked work emails, and drafts that are never sent |
 | [hiring-signals](plugins/hedwigai/skills/hiring-signals/SKILL.md) | Live job posts for a role this month, and sponsored-hiring filings with wages and new seats |
 | [launch-signals](plugins/hedwigai/skills/launch-signals/SKILL.md) | New subdomains, trademark applications, FCC and FDA device registrations — launches before they're announced |
 | [form-d-raises](plugins/hedwigai/skills/form-d-raises/SKILL.md) | Private funding rounds from SEC Form D, including this month's filings |
-| [social-listening](plugins/hedwigai/skills/social-listening/SKILL.md) | Posts, profiles, comments and search on X, LinkedIn, Instagram and YouTube |
+| [social-listening](plugins/hedwigai/skills/social-listening/SKILL.md) | Posts, profiles, comments and search on X, Instagram, YouTube, TikTok and Reddit |
 | [sec-filings](plugins/hedwigai/skills/sec-filings/SKILL.md) | 10-K, 10-Q and 8-K text, filing lists, financials, public float and 13F holders |
 | [fda-lookup](plugins/hedwigai/skills/fda-lookup/SKILL.md) | Drug labels, approvals and patents; medical device establishment registrations |
 | [biotech-diligence](plugins/hedwigai/skills/biotech-diligence/SKILL.md) | Diligence memos on biotech companies: pipeline, lead program data, competitors, PTRS and landscape |

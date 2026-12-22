@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "lead-lists",
   "displayName": "Lead lists with checked emails",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Build a list of companies and people to contact: companies matching a description of a market, who holds a role at each, their work email addresses checked against the mail server, and email drafts that are never sent. Price: $0.03 or less a search, plus up to $0.03 a contact, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

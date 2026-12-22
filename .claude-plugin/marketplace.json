@@ -94,7 +94,7 @@
     {
       "name": "seo-rankings",
       "source": "./plugins/jobs/seo-rankings",
-      "description": "Check where a website ranks on Google for each of a list of keywords, and which sites rank above it, with the history of past checks. Price: $0.0625 a check, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "description": "Check where a website ranks on Google for each of a list of keywords, and which sites rank above it, with the history of past checks. Price: $0.00125 a check, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
       "category": "marketing",
       "keywords": [
         "seo",
@@ -104,9 +104,35 @@
       ]
     },
     {
+      "name": "ai-answer-visibility",
+      "source": "./plugins/jobs/ai-answer-visibility",
+      "description": "Check what ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Google's AI Overview answer to a question, which sites they cite, and whether a brand or site is among them. Price: $0.02 or less an engine asked, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "marketing",
+      "keywords": [
+        "aeo",
+        "geo",
+        "ai-visibility",
+        "chatgpt",
+        "seo"
+      ]
+    },
+    {
+      "name": "ad-planning",
+      "source": "./plugins/jobs/ad-planning",
+      "description": "Plan which search phrases to advertise on and keep the results: how many people search each phrase on Google a month, what a click costs, how many advertisers bid, related phrases, who already ranks, and a workbook that records spend and sign-ups per ad each week. Price: $0.188 a list of up to 1,000 phrases, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "category": "marketing",
+      "keywords": [
+        "google-ads",
+        "keyword-research",
+        "search-volume",
+        "cpc",
+        "ppc"
+      ]
+    },
+    {
       "name": "social-listening",
       "source": "./plugins/jobs/social-listening",
-      "description": "Read what a person, company or topic says in public on X, LinkedIn, Instagram and YouTube — profiles, posts, replies, comments, reactions, followers and keyword search. Price: $0.025 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "description": "Read what a person, company or topic says in public on X, Instagram, YouTube, TikTok and Reddit: profiles, posts, replies, comments, followers, video transcripts and keyword search. Price: $0.025 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
       "category": "marketing",
       "keywords": [
         "social",
@@ -254,7 +280,7 @@
     {
       "name": "cited-web-research",
       "source": "./plugins/jobs/cited-web-research",
-      "description": "Research a question on the web and keep the original of every page and PDF you cite — ranked search results, the passages of pages that bear on a question, archived originals with a citable link, and a live browser for pages that need clicks. Price: $0.0625 or less a request; a live browser $0.005 a minute, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+      "description": "Research a question on the web and keep the original of every page and PDF you cite — ranked search results, archived originals with a citable link, and a live browser for pages that need clicks. Price: $0.02 or less a request; a live browser $0.005 a minute, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
       "category": "research",
       "keywords": [
         "web-research",

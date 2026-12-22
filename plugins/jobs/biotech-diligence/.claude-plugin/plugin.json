@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "biotech-diligence",
   "displayName": "Biotech diligence memos",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Biotech and biopharma due diligence with a cited source for every claim. Price: $0.05 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

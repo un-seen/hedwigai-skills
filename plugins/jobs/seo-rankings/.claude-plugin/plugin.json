@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "seo-rankings",
   "displayName": "Google rankings and who outranks you",
-  "version": "0.7.0",
-  "description": "Check where a website ranks on Google for each of a list of keywords, and which sites rank above it, with the history of past checks. Price: $0.0625 a check, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
+  "version": "0.8.0",
+  "description": "Check where a website ranks on Google for each of a list of keywords, and which sites rank above it, with the history of past checks. Price: $0.00125 a check, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",
     "email": "hello@hedwigai.com",

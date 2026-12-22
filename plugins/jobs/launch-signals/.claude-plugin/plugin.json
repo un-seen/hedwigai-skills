@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "launch-signals",
   "displayName": "Launches before they are announced",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Spot what a company is about to launch before it announces it — new subdomains going live (api., checkout., status.), trademark applications for products not yet on sale, FCC radio equipment registrations, and FDA medical device establishment registrations. Price: $0.003 a lookup, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

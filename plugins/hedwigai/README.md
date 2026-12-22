@@ -1,17 +1,19 @@
 # hedwigai plugin
 
-26 skills and the hedwigai MCP server for research grounded in primary records, with a source cited for every claim:
+28 skills and the hedwigai MCP server for research grounded in primary records, with a source cited for every claim:
 
 - **hedwigai** — When to reach for hedwigai, and which skill answers which question
 - **workbook-state** — Keep a decision log, task status, handoff, tracker or results in a versioned, schema-checked workbook that outlives the session
 - **company-signals** — What a company is doing now — traffic, rankings, hiring, raises, launches, liens — for competitor teardowns and account research
 - **web-traffic** — Estimated monthly Google organic visits for up to 1,000 domains at once
 - **seo-rankings** — Where a site ranks on Google for each keyword, who is above it, and the history
+- **ai-answer-visibility**: What ChatGPT, Gemini and Google's AI answers say to a question, and whether a site is cited
+- **ad-planning**: Google searches a month and click prices per phrase, and a workbook of weekly ad results
 - **lead-lists** — Companies matching a description, who holds a role, checked work emails, and drafts that are never sent
 - **hiring-signals** — Live job posts for a role this month, and sponsored-hiring filings with wages and new seats
 - **launch-signals** — New subdomains, trademark applications, FCC and FDA device registrations — launches before they're announced
 - **form-d-raises** — Private funding rounds from SEC Form D, including this month's filings
-- **social-listening** — Posts, profiles, comments and search on X, LinkedIn, Instagram and YouTube
+- **social-listening** — Posts, profiles, comments and search on X, Instagram, YouTube, TikTok and Reddit
 - **sec-filings** — 10-K, 10-Q and 8-K text, filing lists, financials, public float and 13F holders
 - **fda-lookup** — Drug labels, approvals and patents; medical device establishment registrations
 - **biotech-diligence** — Diligence memos on biotech companies: pipeline, lead program data, competitors, PTRS and landscape

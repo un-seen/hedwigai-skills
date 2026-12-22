@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "reference-checker",
   "displayName": "Reference checker for papers and theses",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Check every reference in a thesis, dissertation, paper, grant proposal or report: each entry under References or Bibliography is looked up in Crossref and on the web and marked found, found with different authors or year, or not found, and each sentence that cites it — [3], (Smith et al., 2020), Smith (2020), a footnote — is read against the work it cites. Price: $0.05 a document, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",
