@@ -1,0 +1,53 @@
+{
+  "name": "pi-hedwigai",
+  "version": "0.8.0",
+  "description": "Cited data on companies, markets and people, and versioned workbooks that keep results between sessions, for pi through the hedwigai MCP.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "mcp",
+    "research",
+    "leads",
+    "seo",
+    "sec",
+    "fda",
+    "trade-data",
+    "workbooks",
+    "hedwigai"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ],
+    "image": "https://www.hedwigai.com/logo-512.png"
+  },
+  "files": [
+    "index.ts",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/un-seen/hedwigai-skills.git",
+    "directory": "plugins/pi"
+  },
+  "bugs": {
+    "url": "https://github.com/un-seen/hedwigai-skills/issues"
+  },
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "license": "MIT"
+}

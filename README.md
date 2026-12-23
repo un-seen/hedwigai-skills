@@ -23,7 +23,7 @@ Claude Code:
 /plugin install form-d-raises@hedwigai
 ```
 
-Cursor: add this repository as a plugin marketplace, then pick a job. GitHub Copilot: `plugins/copilot` carries every skill. Any agent that reads skills: `npx skills add un-seen/hedwigai-skills`.
+Cursor: add this repository as a plugin marketplace, then pick a job. GitHub Copilot: `plugins/copilot` carries every skill. [pi](https://pi.dev): `pi install npm:pi-hedwigai`. Any agent that reads skills: `npx skills add un-seen/hedwigai-skills`.
 
 | Plugin | Job | Price |
 | --- | --- | --- |
