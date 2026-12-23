@@ -4,13 +4,16 @@
 Each job in plugins/jobs.json becomes plugins/jobs/<skill>/ with the skill, the
 hedwigai MCP server, and manifests for Claude Code (.claude-plugin) and Cursor
 (.cursor-plugin). plugins/copilot/ carries every job skill for GitHub Copilot.
-The marketplace files list them all. The skill text is copied, never edited
-here: change plugins/hedwigai/skills/<skill>/SKILL.md and rerun.
+plugins/pi/ is the npm package pi-hedwigai for the pi coding agent: its
+package.json and skills are written here, its index.ts and README.md by hand.
+The marketplace files list them all. The skill text is copied, and
+changed only for pi (see pi_skill): change plugins/hedwigai/skills/<skill>/SKILL.md and rerun.
 
     python3 scripts/build_plugins.py          # write
     python3 scripts/build_plugins.py --check  # fail if anything is out of date
 """
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -19,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "plugins" / "hedwigai" / "skills"
 JOBS = ROOT / "plugins" / "jobs"
 COPILOT = ROOT / "plugins" / "copilot"
+PI = ROOT / "plugins" / "pi"
 REPO = "https://github.com/un-seen/hedwigai-skills"
 MCP_URL = "https://mcp.hedwigai.com/"
 AUTHOR = {"name": "hedwigai inc", "email": "hello@hedwigai.com", "url": "https://hedwigai.com"}
@@ -40,6 +44,22 @@ def first_sentence(text):
 
 def plugin_description(job):
     return f"{first_sentence(skill_description(job['skill']))} Price: {job['price']}, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP."
+
+
+def pi_skill(skill):
+    """A skill as pi needs it: pi has a `bash` of its own that runs on the
+    user's machine, so hedwigai's is named in full, and connecting is one
+    command, because the package already registers the server."""
+    text = (SKILLS / skill / "SKILL.md").read_text()
+    login = "tell the user to run `/mcp login hedwigai`"
+    text = re.sub(r"tell the user to connect hedwigai\b.*?as a remote MCP server\.", lambda m: login + ".", text)
+    text = re.sub(r"tell the user how to connect it rather than answering from memory:\n\n(?:- .*\n)+",
+                  lambda m: login + " rather than answering from memory.\n", text)
+    text = text.replace("`bash`", "`mcp__hedwigai__bash`")
+    for left in ("claude.ai/directory", "/plugin "):
+        if left in text:
+            raise SystemExit(f"{skill}: the pi copy still tells people to connect through another client ({left})")
+    return text.encode()
 
 
 def dump(obj):
@@ -76,8 +96,23 @@ def wanted():
         files[base / "icon.png"] = ICON.read_bytes()
         files[base / "skills" / s / "SKILL.md"] = (SKILLS / s / "SKILL.md").read_bytes()
         files[COPILOT / "skills" / s / "SKILL.md"] = (SKILLS / s / "SKILL.md").read_bytes()
+        files[PI / "skills" / s / "SKILL.md"] = pi_skill(s)
     for core in ("hedwigai", "workbook-state"):
         files[COPILOT / "skills" / core / "SKILL.md"] = (SKILLS / core / "SKILL.md").read_bytes()
+        files[PI / "skills" / core / "SKILL.md"] = pi_skill(core)
+    files[PI / "package.json"] = dump({
+        "name": "pi-hedwigai", "version": version,
+        "description": "Cited data on companies, markets and people, and versioned workbooks that keep results between sessions, for pi through the hedwigai MCP.",
+        "type": "module",
+        "keywords": ["pi-package", "pi-extension", "pi", "mcp", "research", "leads", "seo", "sec", "fda", "trade-data", "workbooks", "hedwigai"],
+        "pi": {"extensions": ["./index.ts"], "skills": ["./skills"], "image": "https://www.hedwigai.com/logo-512.png"},
+        "files": ["index.ts", "skills", "README.md", "LICENSE"],
+        "peerDependencies": {"@earendil-works/pi-coding-agent": "*"},
+        "homepage": "https://hedwigai.com",
+        "repository": {"type": "git", "url": f"git+{REPO}.git", "directory": "plugins/pi"},
+        "bugs": {"url": f"{REPO}/issues"},
+        "author": AUTHOR, "license": "MIT",
+    }).encode()
     files[COPILOT / "plugin.json"] = dump({
         "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
         "name": "hedwigai", "version": version,
@@ -108,7 +143,7 @@ def main():
     check = "--check" in sys.argv
     files = wanted()
     stale = [p for p, b in files.items() if not p.exists() or p.read_bytes() != b]
-    gen_dirs = [JOBS, COPILOT / "skills"]
+    gen_dirs = [JOBS, COPILOT / "skills", PI / "skills"]
     extra = [p for d in gen_dirs if d.exists() for p in d.rglob("*") if p.is_file() and p not in files]
     if check:
         for p in stale + extra:
