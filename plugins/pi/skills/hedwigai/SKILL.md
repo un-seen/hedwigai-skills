@@ -20,6 +20,7 @@ The user signs in the first time a tool is called.
 | One fact ("When did X last raise?", "Is X hiring engineers?") | `ask` — it answers from the account's workbooks and data programs, says `unsure` rather than guess, and lists its sources |
 | To look something up in a register or log themselves | `mcp__hedwigai__bash` — a read-only shell holding the data programs; `help` lists them, `<program> --help` shows usage |
 | A report, list or tracker | `create_workbook` with a one-sentence `instruction`; it starts a research run |
+| What earlier sessions decided or left | `read_notes` with the project; `note` to leave it for the next one |
 | Something already researched | `find_workbooks` (`query` or `describe`), then `read_workbook` |
 | To know whether a report is still right | `run_workbook` with the instruction "recheck the sources" (a billed run) |
 
@@ -29,7 +30,7 @@ Run `programs list` in `mcp__hedwigai__bash` for every program and what it bills
 
 | Question | Skill | Programs |
 | --- | --- | --- |
-| Keep a log, tracker, handoff or results that must outlive the session or be shared | workbook-state | workbooks |
+| Take notes for the next session, or keep a tracker or results that are shared | workbook-state | `note`, `read_notes`, workbooks |
 | What is a company doing right now? | company-signals | several, below |
 | How much search traffic does a site get? | web-traffic | `traffic` |
 | Where does a site rank on Google, and who is above it? | seo-rankings | `rank`, `series` |

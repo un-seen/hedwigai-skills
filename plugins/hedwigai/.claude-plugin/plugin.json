@@ -2,7 +2,7 @@
   "name": "hedwigai",
   "displayName": "hedwigai",
   "version": "0.8.0",
-  "description": "Cited data your agent saves into checked workbooks: company signals, web traffic, SEO rankings, lead lists, hiring, launches, social, SEC and FDA records, imports, rents, model prices and more, each with its source; workbooks are versioned and schema-checked, and runs go on after the session ends.",
+  "description": "Notes your AI assistants share between sessions, and cited data: company signals, web traffic, SEO rankings, lead lists, hiring, launches, social, SEC and FDA records, imports, rents, model prices and more, each with its source; workbooks are versioned and schema-checked, and runs go on after the session ends.",
   "author": {
     "name": "hedwigai inc",
     "email": "hello@hedwigai.com",

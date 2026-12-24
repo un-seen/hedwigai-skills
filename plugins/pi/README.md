@@ -21,12 +21,12 @@ Your browser opens to sign in to your hedwigai account, or to make one. It needs
 - "Which US companies raised a Series A this month? Cite the filings."
 - "Who is hiring data engineers in Austin, and at what wage?"
 - "How much search traffic do these ten domains get?"
-- "Keep a decision log for this project that the next session can read."
+- "Note what we decided, so the next session starts from it."
 
 ## What it adds
 
 - The hedwigai MCP server, `https://mcp.hedwigai.com/`. Its tools are named `mcp__hedwigai__<tool>`.
-- One skill for each kind of question, such as `form-d-raises`, `hiring-signals`, `lead-lists`, `sec-filings`, `us-importers` and `llm-prices`, and `workbook-state` for keeping logs, trackers and handoffs.
+- One skill for each kind of question, such as `form-d-raises`, `hiring-signals`, `lead-lists`, `sec-filings`, `us-importers` and `llm-prices`, and `workbook-state` for notes between sessions, trackers and results.
 
 `mcp__hedwigai__bash` is a read-only shell on hedwigai's server. It is not pi's own `bash`, and it cannot see your files.
 
