@@ -1,7 +1,7 @@
 {
   "name": "social-listening",
   "displayName": "Social listening",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Read what a person, company or topic says in public on X, Instagram, YouTube, TikTok and Reddit: profiles, posts, replies, comments, followers, video transcripts and keyword search. Price: $0.025 or less a request, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

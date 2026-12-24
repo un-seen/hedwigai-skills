@@ -1,7 +1,7 @@
 {
   "name": "ai-answer-visibility",
   "displayName": "How ChatGPT and Google AI answer",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Check what ChatGPT, Gemini, Google AI Mode, Bing AI Mode and Google's AI Overview answer to a question, which sites they cite, and whether a brand or site is among them. Price: $0.02 or less an engine asked, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

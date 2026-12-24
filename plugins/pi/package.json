@@ -1,6 +1,6 @@
 {
   "name": "pi-hedwigai",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Notes your AI assistants share between sessions, in workbooks you can open and correct, and cited data on companies, markets and people, for pi through the hedwigai MCP.",
   "type": "module",
   "keywords": [

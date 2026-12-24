@@ -14,7 +14,7 @@ description: "Take notes that outlive this session, and keep shared trackers and
 - **At the start of a session**, `read_notes` with the project's name, before asking the user what was done.
 - **Give the user the `link`** in the answer when the notes are first made. The notes are an ordinary workbook they can open, correct and share.
 
-Do not build a decision log or a handoff by hand with `create_workbook`: use `note`, so every assistant finds it in the same place. If the user names a workbook to write in, write in that one.
+Do not build a decision log or a handoff by hand with `create_workbook`: use `note`, so every assistant finds it in the same place. If the user names a workbook to write in, write in that one. What you save in a tracker or document is not noted as well: the workbook is already the record.
 
 ## Workbooks: tables and documents people work in
 

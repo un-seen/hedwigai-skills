@@ -1,6 +1,6 @@
 {
   "_about": "One plugin per job, generated from plugins/hedwigai/skills/<skill> by scripts/build_plugins.py. Edit the skill there and this list here, never the generated plugins/jobs/ tree. Prices are the hedwigai programs' list prices (`programs list` in the hedwigai shell) and are billed to the account's prepaid credit; new accounts start with $2 free.",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "jobs": [
     {
       "skill": "form-d-raises",
