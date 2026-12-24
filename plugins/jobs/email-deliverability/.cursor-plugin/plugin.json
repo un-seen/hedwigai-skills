@@ -1,7 +1,7 @@
 {
   "name": "email-deliverability",
   "displayName": "Email deliverability check",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Check a domain's email authentication and registration — SPF, DKIM, DMARC policy, MX and nameservers, and how old the domain is. Price: free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

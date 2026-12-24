@@ -1,7 +1,7 @@
 {
   "name": "cited-web-research",
   "displayName": "Cited web research",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Research a question on the web and keep the original of every page and PDF you cite — ranked search results, archived originals with a citable link, and a live browser for pages that need clicks. Price: $0.02 or less a request; a live browser $0.005 a minute, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

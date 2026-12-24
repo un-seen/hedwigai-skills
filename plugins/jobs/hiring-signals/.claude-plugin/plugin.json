@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hiring-signals",
   "displayName": "Who is hiring",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Find who is hiring and for what — live job posts for a role this month from Greenhouse, Lever and Ashby boards, and US sponsored-hiring filings with one employer's job titles, wages offered and worksites, or every employer adding new positions in a place or discipline. Price: $0.0015 a search; job posts free, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

@@ -8,7 +8,7 @@
 [![mcp.so](https://img.shields.io/badge/mcp.so-hedwigai-black)](https://mcp.so/servers/hedwigai)
 [![License](https://img.shields.io/github/license/un-seen/hedwigai-skills?color=black)](LICENSE)
 
-**Cited data your agent saves into checked workbooks.** Skills for AI agents that turn questions about companies, markets and people into answers grounded in primary records — web traffic and Google rankings, leads and checked emails, hiring, raises, launches, social posts, SEC filings, FDA records, US customs shipments, rents, model prices — with a source cited for every claim. They also check the references in a thesis or paper.
+**Notes your AI assistants share, with cited data.** Claude Code, Codex and Cursor save the decisions, figures and next steps that matter, and the next session starts from them. Every project's notes are a workbook you can open, correct and share. Skills for AI agents that turn questions about companies, markets and people into answers grounded in primary records — web traffic and Google rankings, leads and checked emails, hiring, raises, launches, social posts, SEC filings, FDA records, US customs shipments, rents, model prices — with a source cited for every claim. They also check the references in a thesis or paper.
 
 They run on the [hedwigai MCP](https://claude.ai/directory/hedwigai). Larger jobs become **workbooks**: living documents that a research run writes, cites and keeps current, and that tell you when a cited source changes.
 
@@ -61,7 +61,7 @@ The job plugins are generated from `plugins/hedwigai/skills` by `scripts/build_p
 | Skill | Use it for |
 | --- | --- |
 | [hedwigai](plugins/hedwigai/skills/hedwigai/SKILL.md) | When to reach for hedwigai, and which skill answers which question |
-| [workbook-state](plugins/hedwigai/skills/workbook-state/SKILL.md) | Keep a decision log, task status, handoff, tracker or results in a versioned, schema-checked workbook that outlives the session, instead of a loose local file |
+| [workbook-state](plugins/hedwigai/skills/workbook-state/SKILL.md) | Take notes the next session starts from (decisions, figures, handoffs), and keep trackers and results in versioned, schema-checked workbooks, instead of a loose local file |
 | [company-signals](plugins/hedwigai/skills/company-signals/SKILL.md) | What a company is doing now — traffic, rankings, hiring, raises, launches, liens — for competitor teardowns and account research |
 | [web-traffic](plugins/hedwigai/skills/web-traffic/SKILL.md) | Estimated monthly Google organic visits for up to 1,000 domains at once |
 | [seo-rankings](plugins/hedwigai/skills/seo-rankings/SKILL.md) | Where a site ranks on Google for each keyword, who is above it, and the history |

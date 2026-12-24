@@ -1,7 +1,7 @@
 {
   "name": "ad-planning",
   "displayName": "Search phrases to advertise on",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Plan which search phrases to advertise on and keep the results: how many people search each phrase on Google a month, what a click costs, how many advertisers bid, related phrases, who already ranks, and a workbook that records spend and sign-ups per ad each week. Price: $0.188 a list of up to 1,000 phrases, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",

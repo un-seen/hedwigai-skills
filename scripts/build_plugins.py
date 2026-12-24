@@ -102,9 +102,9 @@ def wanted():
         files[PI / "skills" / core / "SKILL.md"] = pi_skill(core)
     files[PI / "package.json"] = dump({
         "name": "pi-hedwigai", "version": version,
-        "description": "Cited data on companies, markets and people, and versioned workbooks that keep results between sessions, for pi through the hedwigai MCP.",
+        "description": "Notes your AI assistants share between sessions, in workbooks you can open and correct, and cited data on companies, markets and people, for pi through the hedwigai MCP.",
         "type": "module",
-        "keywords": ["pi-package", "pi-extension", "pi", "mcp", "research", "leads", "seo", "sec", "fda", "trade-data", "workbooks", "hedwigai"],
+        "keywords": ["pi-package", "pi-extension", "pi", "mcp", "notes", "note-taking", "memory", "agent-memory", "handoff", "research", "leads", "seo", "sec", "fda", "trade-data", "workbooks", "hedwigai"],
         "pi": {"extensions": ["./index.ts"], "skills": ["./skills"], "image": "https://www.hedwigai.com/logo-512.png"},
         "files": ["index.ts", "skills", "README.md", "LICENSE"],
         "peerDependencies": {"@earendil-works/pi-coding-agent": "*"},
@@ -116,9 +116,9 @@ def wanted():
     files[COPILOT / "plugin.json"] = dump({
         "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
         "name": "hedwigai", "version": version,
-        "description": "Cited data your agent saves into checked workbooks, for Copilot through the hedwigai MCP: who raised money, who is hiring, lead lists with checked emails, website traffic, Google rankings, SEC and FDA records, US importers, rents, LLM prices and more, each priced per request from a prepaid credit ($2 free). Results that matter are kept in versioned, schema-checked workbooks.",
+        "description": "Notes your AI assistants share between sessions, and cited data, for Copilot through the hedwigai MCP: who raised money, who is hiring, lead lists with checked emails, website traffic, Google rankings, SEC and FDA records, US importers, rents, LLM prices and more, each priced per request from a prepaid credit ($2 free). Results that matter are kept in versioned, schema-checked workbooks.",
         "author": AUTHOR, "homepage": "https://hedwigai.com", "repository": f"{REPO}/tree/main/plugins/copilot",
-        "license": "MIT", "keywords": ["mcp", "research", "leads", "seo", "sec", "fda", "trade-data", "workbooks"],
+        "license": "MIT", "keywords": ["mcp", "notes", "memory", "research", "leads", "seo", "sec", "fda", "trade-data", "workbooks"],
     }).encode()
     files[COPILOT / "mcp.json"] = dump({
         "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",

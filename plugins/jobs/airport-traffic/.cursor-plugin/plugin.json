@@ -1,7 +1,7 @@
 {
   "name": "airport-traffic",
   "displayName": "Airport flight movements",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Get every flight movement at an airport on a given day, about a year back or ninety days ahead, with per-terminal and per-hour rollups. Price: $0.05 an airport-day, from the account's credit; new accounts get $2 free. Runs on the hedwigai MCP.",
   "author": {
     "name": "hedwigai inc",
