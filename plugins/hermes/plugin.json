@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hedwigai",
+  "version": "0.9.0",
+  "description": "Notes and workbooks your AI assistants share between sessions, and cited public data, through the hosted hedwigai MCP server. Sign in with your hedwigai account.",
+  "author": {
+    "name": "hedwigai inc",
+    "email": "hello@hedwigai.com",
+    "url": "https://hedwigai.com"
+  },
+  "homepage": "https://hedwigai.com",
+  "repository": "https://github.com/un-seen/hedwigai-skills",
+  "license": "MIT",
+  "keywords": ["mcp", "notes", "memory", "workbooks", "spreadsheets", "research", "leads", "seo", "sec", "fda", "trade-data"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "hedwigai": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
